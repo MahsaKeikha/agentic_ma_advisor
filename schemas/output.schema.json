@@ -1,0 +1,1 @@
+{"type":"object","properties":{"findings":{"type":"array"},"risks":{"type":"array"},"recommendation":{"type":"string"}}}

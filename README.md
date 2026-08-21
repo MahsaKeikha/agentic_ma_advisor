@@ -1,3 +1,8 @@
 # Agentic M&A Advisor
 
-Multi-agent M&A analysis and transaction decision-support system.
+A five-agent M&A decision-support system for strategy, diligence, valuation, risk, and integration planning.
+
+## Run
+`python run.py`
+
+Consequential transaction decisions remain human-authorized.
